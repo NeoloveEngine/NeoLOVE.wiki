@@ -4,6 +4,16 @@
 
 **Everything in NeoLOVE is in very early development is subject to change**      <sub>especially with error handling!</sub>
 
+### Full API references
+- [Runtime and Globals](Runtime-and-Globals)
+- [App Module (`app`)](App-Module)
+- [ECS Module (`ecs`)](ECS-Module)
+- [Transform Module (`transform`)](Transform-Module)
+- [Core Module (`core`) and `Color4`](Core-Module)
+- [Assets Module (`assets`)](Assets-Module)
+- [Audio Module (`audio`)](Audio-Module)
+- [Input Module (`input` / `userInput`)](Input-Module)
+
 ### Creating a new project
 Open a new terminal and run the command:
 ```bash
