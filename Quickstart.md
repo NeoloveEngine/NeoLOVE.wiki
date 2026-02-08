@@ -72,3 +72,34 @@ What this module does is return a component where:
  - create update event that handles the movement of the entity
 Now if you run the project, you will see the block move up and down at a consistent pace
 <img width="902" height="738" alt="image" src="https://github.com/user-attachments/assets/8ae6d61e-43c5-4004-93cb-27721bcf13ca" />
+
+### Input module
+NeoLOVE exposes user input as a global table named `input` (alias: `userInput`).
+
+Common functions:
+- `input.isKeyDown("w")`
+- `input.isKeyPressed("Space")`
+- `input.isKeyReleased("Enter")`
+- `input.isMouseDown("left")`
+- `input.isMousePressed("left")`
+- `input.isMouseReleased("right")`
+- `input.getMouseWheel()` -> returns `(x, y)`
+- `input.getLastKeyPressed()` -> returns last key or `nil`
+- `input.getCharPressed()` -> returns next typed char or `nil`
+
+Example:
+```luau
+ecs.addSystem({
+    update = function(self, dt)
+        if input.isKeyDown("a") then
+            myEntity.x -= 200 * dt
+        end
+        if input.isKeyDown("d") then
+            myEntity.x += 200 * dt
+        end
+        if input.isMousePressed("left") then
+            print("Clicked!")
+        end
+    end
+})
+```
